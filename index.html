@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closet Chic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+    <img src="images/logo.png" alt="Closet Chic Logo">
+</div>
+    </header>
+
+<nav>
+    <div class="menu-icon" id="menuIcon">☰</div>
+
+    <a href="#">Home</a>
+    <a href="#">Women</a>
+    <a href="#">Men</a>
+    <a href="#">Beauty</a>
+    <a href="#">Accessories</a>
+    <a href="#">Contact</a>
+
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+
+    <a href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a>
+
+    <button id="darkMode">🌙</button>
+</nav>
+
+    <section class="hero fade">
+
+    <img src="images/Banner Image1.png"
+         class="slide active desktop-banner"
+         id="banner1"
+         alt="Banner 1">
+
+    <img src="images/Banner Image2.png"
+         class="slide desktop-banner"
+         id="banner2"
+         alt="Banner 2">
+
+    <img src="images/Banner1 Image.png"
+         class="slide mobile-banner"
+         id="mobileBanner1"
+         alt="Mobile Banner 1">
+
+    <img src="images/Banner2 Image.png"
+         class="slide mobile-banner"
+         id="mobileBanner2"
+         alt="Mobile Banner 2">
+
+</section> 
+
+<div class="hero-button">
+    <a href="#products" class="hero-btn">Shop Now</a>
+</div>
+
+    <section class="search fade">
+        <input type="text" placeholder="Search Products">
+    </section>
+
+<section class="price-filter fade">
+
+    <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="499-999">₹499 - ₹999</option>
+        <option value="1000-1999">₹1000 - ₹1999</option>
+        <option value="2000-2999">₹2000 - ₹2999</option>
+        <option value="3000-3999">₹3000 - ₹3999</option>
+        <option value="4000-4999">₹4000 - ₹4999</option>
+    </select>
+
+</section>
+
+<section class="sort-section fade">
+
+    <select id="sortPrice">
+        <option value="default">Sort By Price</option>
+        <option value="low">Low to High</option>
+        <option value="high">High to Low</option>
+    </select>
+
+</section>
+
+<section class="categories fade">
+
+    <h2>Shop By Category</h2>
+
+    <div class="category-container">
+
+    <div class="category-card filter-card" data-category="all">
+        <img src="images/All.png">
+        <h3>All</h3>
+    </div>
+
+    <div class="category-card filter-card" data-category="women">
+        <img src="images/Women.png">
+        <h3>Women's Fashion</h3>
+    </div>
+
+    <div class="category-card filter-card" data-category="men">
+        <img src="images/Men.png">
+        <h3>Men's Fashion</h3>
+    </div>
+
+    <div class="category-card filter-card" data-category="accessories">
+        <img src="images/Accessories.png">
+        <h3>Accessories</h3>
+    </div>
+
+</div>
+
+</section>
+
+    <main class="fade">
+
+        <h2 id="products" class="product-heading">Featured Products</h2>
+
+        <div class="product-container">
+
+      <div class="product-card" data-category="women">
+
+    <img src="images/product1.jpeg" alt="Product 1"
+onclick="viewProduct('Womens Summer Short Sleeve Square Neck Split Midi Dress',999,'images/product1.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Womens Summer Short Sleeve Square Neck Split Midi Dresses Smart Casual Dress</h3>
+
+    <p>₹999</p>
+
+    <button class="buy-btn" onclick="buyNow('Womens Summer Short Sleeve Square Neck Split Midi Dresses Smart Casual Dress',999)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Womens Summer Short Sleeve Square Neck Split Midi Dresses Smart Casual Dress',999,'images/product1.jpeg')">
+        Add to Cart
+    </button>
+
+</div>     
+
+<div class="product-card" data-category="women">
+
+    <img src="images/product2.webp" alt="Product 2"
+onclick="viewProduct('Black Halter Neck A-Line Dress',1499,'images/product2.webp')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Black Halter Neck A-Line Dress</h3>
+
+    <p>₹1499</p>
+
+    <button class="buy-btn" onclick="buyNow('Black Halter Neck A-Line Dress',1499)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Black Halter Neck A-Line Dress',1499,'images/product2.webp')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="women">
+
+    <img src="images/product3.jpeg" alt="Product 3"
+onclick="viewProduct('Womens Wide High Waist Jeans',1999,'images/product3.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Womens Wide High Waist Jeans</h3>
+
+    <p>₹1999</p>
+
+    <button class="buy-btn" onclick="buyNow('Womens Wide High Waist Jeans',1999)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Womens Wide High Waist Jeans',1999,'images/product3.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="women">
+
+    <img src="images/product4.jpeg" alt="Product 4"
+onclick="viewProduct('Women Ethnic Motifs Embroidered Regular Thread Work Kurta with Palazzos & With Dupatta',1999,'images/product4.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Women Ethnic Motifs Embroidered Regular Thread Work Kurta with Palazzos & With Dupatta</h3>
+
+    <p>₹1999</p>
+
+    <button class="buy-btn" onclick="buyNow('Women Ethnic Motifs Embroidered Regular Thread Work Kurta with Palazzos & With Dupatta',1999)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Women Ethnic Motifs Embroidered Regular Thread Work Kurta with Palazzos & With Dupatta',1999,'images/product4.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="accessories">
+
+    <img src="images/product5.jpeg" alt="Product 5"
+onclick="viewProduct('Chocolate Brown Asymmetrical Heel',4999,'images/product5.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐⭐ (5.0)</div>
+
+    <h3>Chocolate Brown Asymmetrical Heel</h3>
+
+    <p>₹4999</p>
+
+    <button class="buy-btn" onclick="buyNow('Chocolate Brown Asymmetrical Heel',4999)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Chocolate Brown Asymmetrical Heel',4999,'images/product5.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="women">
+
+    <img src="images/product6.jpeg" alt="Product 6"
+onclick="viewProduct('Solid Sweetheart Neck Corset Top',1399,'images/product6.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Solid Sweetheart Neck Corset Top</h3>
+
+    <p>₹1399</p>
+
+    <button class="buy-btn" onclick="buyNow('Solid Sweetheart Neck Corset Top',1399)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Solid Sweetheart Neck Corset Top',1399,'images/product6.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="women">
+
+    <img src="images/product7.jpeg" alt="Product 7"
+onclick="viewProduct('Women White & Black Acrylic Jumper',999,'images/product7.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Women White & Black Acrylic Jumper</h3>
+
+    <p>₹999</p>
+
+    <button class="buy-btn" onclick="buyNow('Women White & Black Acrylic Jumper',999)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Women White & Black Acrylic Jumper',999,'images/product7.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+<div class="product-card" data-category="women">
+
+    <img src="images/product8.jpeg" alt="Product 8"
+onclick="viewProduct('Collared Button-front Top',1499,'images/product8.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Collared Button-front Top</h3>
+
+    <p>₹1499</p>
+
+    <button class="buy-btn" onclick="buyNow('Collared Button-front Top',1499)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Collared Button-front Top',1499,'images/product8.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="accessories">
+
+    <img src="images/product9.jpeg" alt="Product 9"
+onclick="viewProduct('Running Shoes',2999,'images/product9.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐⭐ (5.0)</div>
+
+    <h3>Running Shoes</h3>
+
+    <p>₹2999</p>
+
+    <button class="buy-btn" onclick="buyNow('Running Shoes',2999)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Running Shoes',2999,'images/product9.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="accessories">
+
+    <img src="images/product10.jpeg" alt="Product 10"
+onclick="viewProduct('Women Dial & Stainless Steel Wrap Around Straps Analogue Watch Scarlet 501 Silver',2499,'images/product10.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Women Dial & Stainless Steel Wrap Around Straps Analogue Watch Scarlet 501 Silver</h3>
+
+    <p>₹2499</p>
+
+    <button class="buy-btn" onclick="buyNow('Women Dial & Stainless Steel Wrap Around Straps Analogue Watch Scarlet 501 Silver',2499)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Women Dial & Stainless Steel Wrap Around Straps Analogue Watch Scarlet 501 Silver',2499,'images/product10.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="men">
+
+    <img src="images/product11.jpeg" alt="Product 11"
+onclick="viewProduct('Checked Pullover',799,'images/product11.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Checked Pullover</h3>
+
+    <p>₹799</p>
+
+    <button class="buy-btn" onclick="buyNow('Checked Pullover',799)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Checked Pullover',799,'images/product11.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="men">
+
+    <img src="images/product12.jpeg" alt="Product 12"
+onclick="viewProduct('Men Geometric Thread Work Kurta',899,'images/product12.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Men Geometric Thread Work Kurta</h3>
+
+    <p>₹899</p>
+
+    <button class="buy-btn" onclick="buyNow('Men Geometric Thread Work Kurta',899)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Men Geometric Thread Work Kurta',899,'images/product12.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+<div class="product-card" data-category="accessories">
+
+    <img src="images/product13.jpeg" alt="Product 13"
+onclick="viewProduct('Leather Belt',499,'images/product13.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+
+    <h3>Leather Belt</h3>
+
+    <p>₹499</p>
+
+    <button class="buy-btn" onclick="buyNow('Leather Belt',499)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Leather Belt',499,'images/product13.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="men">
+
+    <img src="images/product14.jpeg" alt="Product 14"
+onclick="viewProduct('Men Wide Leg Mid-Rise Light Fade Jeans',1299,'images/product14.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐⭐ (5.0)</div>
+
+    <h3>Men Wide Leg Mid-Rise Light Fade Jeans</h3>
+
+    <p>₹1299</p>
+
+    <button class="buy-btn" onclick="buyNow('Men Wide Leg Mid-Rise Light Fade Jeans',1299)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Men Wide Leg Mid-Rise Light Fade Jeans',1299,'images/product14.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+<div class="product-card" data-category="men">
+
+    <img src="images/product15.jpeg" alt="Product 15"
+onclick="viewProduct('Men Navy Blue Regular Fit Solid Casual Shirt',799,'images/product15.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+
+    <h3>Men Navy Blue Regular Fit Solid Casual Shirt</h3>
+
+    <p>₹799</p>
+
+    <button class="buy-btn" onclick="buyNow('Men Navy Blue Regular Fit Solid Casual Shirt',799)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Men Navy Blue Regular Fit Solid Casual Shirt',799,'images/product15.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="accessories">
+
+    <img src="images/product16.jpeg" alt="Product 16"
+onclick="viewProduct('Colourblocked Structured Handbag',1099,'images/product16.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+
+    <h3>Colourblocked Structured Handbag</h3>
+
+    <p>₹1099</p>
+
+    <button class="buy-btn" onclick="buyNow('Colourblocked Structured Handbag',1099)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Colourblocked Structured Handbag',1099,'images/product16.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="men">
+
+    <img src="images/product17.jpeg" alt="Product 17"
+onclick="viewProduct('Men Short Sleeve Regular Fit Solid Polo Tshirt',699,'images/product17.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐⭐ (5.0)</div>
+
+    <h3>Men Short Sleeve Regular Fit Solid Polo Tshirt</h3>
+
+    <p>₹699</p>
+
+    <button class="buy-btn" onclick="buyNow('Men Short Sleeve Regular Fit Solid Polo Tshirt',699)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Men Short Sleeve Regular Fit Solid Polo Tshirt',699,'images/product17.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="accessories">
+
+    <img src="images/product18.jpeg" alt="Product 18"
+onclick="viewProduct('Classic Cap',499,'images/product18.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+
+    <h3>Classic Cap</h3>
+
+    <p>₹499</p>
+
+    <button class="buy-btn" onclick="buyNow('Classic Cap',499)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Classic Cap',499,'images/product18.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="accessories">
+
+    <img src="images/product19.jpeg" alt="Product 19"
+onclick="viewProduct('Leather Wallet',999,'images/product19.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐⭐ (5.0)</div>
+
+    <h3>Leather Wallet</h3>
+
+    <p>₹599</p>
+
+    <button class="buy-btn" onclick="buyNow('Leather Wallet',999)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Leather Wallet',999,'images/product19.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+
+<div class="product-card" data-category="accessories">
+
+    <img src="images/product20.jpeg" alt="Product 20"
+onclick="viewProduct('Travel Backpack',1799,'images/product20.jpeg')">
+
+    <span class="wishlist">♡</span>
+
+    <div class="rating">⭐⭐⭐⭐☆ (4.2)</div>
+
+    <h3>Travel Backpack</h3>
+
+    <p>₹1799</p>
+
+    <button class="buy-btn" onclick="buyNow('Travel Backpack',1799)">
+        Buy Now
+    </button>
+
+    <button class="cart-btn" onclick="addToCart('Travel Backpack',1799,'images/product20.jpeg')">
+        Add to Cart
+    </button>
+
+</div>
+
+    </main>
+
+    <section class="about fade">
+
+    <div class="about-image">
+        <img src="images/About.png" alt="About Closet Chic">
+    </div>
+
+    <div class="about-content">
+
+        <h2>About Closet Chic</h2>
+
+        <p>
+            Closet Chic is your one-stop destination for fashion, beauty and accessories.
+            We bring premium quality products with modern style for everyone.
+        </p>
+
+    </div>
+
+</section>
+
+    <section class="contact fade">
+
+    <div class="contact-image">
+        <img src="./images/Contact.png" alt="Contact Closet Chic">
+    </div>
+
+    <div class="contact-content">
+
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="name" placeholder="Your Name">
+
+            <input type="email" id="email" placeholder="Your Email">
+
+            <textarea id="message" placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<section class="footer-image fade">
+    <img src="images/Footer.png" alt="Footer Banner">
+</section>
+
+    <div id="popup" class="popup">
+
+    <span id="closePopup">&times;</span>
+
+    <img id="popupImg" src="" alt="Product">
+
+</div>
+
+    <div id="toast"></div>
+
+    <button id="topBtn">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>  
